@@ -1,0 +1,554 @@
+{
+  "Groundwater potential": {
+    "group": "Water",
+    "description": "Where rain is most likely to soak in and be stored underground.",
+    "pointsHint": "Wells or borewells with good yield",
+    "layers": [
+      {
+        "name": "Rainfall",
+        "direction": "higher",
+        "importance": 7
+      },
+      {
+        "name": "Slope",
+        "direction": "lower",
+        "importance": 8
+      },
+      {
+        "name": "Lineament density",
+        "direction": "higher",
+        "importance": 6
+      },
+      {
+        "name": "Drainage density",
+        "direction": "lower",
+        "importance": 5
+      },
+      {
+        "name": "Land cover",
+        "direction": "categorical",
+        "importance": 4,
+        "ratings": {
+          "10": 4,
+          "20": 4,
+          "30": 3,
+          "40": 5,
+          "50": 1,
+          "60": 2,
+          "70": 1,
+          "80": 5,
+          "90": 5,
+          "95": 4,
+          "100": 2
+        }
+      },
+      {
+        "name": "Soil texture",
+        "direction": "categorical",
+        "importance": 6,
+        "ratings": {
+          "1": 1,
+          "2": 1,
+          "3": 2,
+          "4": 2,
+          "5": 2,
+          "6": 3,
+          "7": 3,
+          "8": 3,
+          "9": 4,
+          "10": 3,
+          "11": 5,
+          "12": 5
+        }
+      },
+      {
+        "name": "Topographic wetness index",
+        "direction": "higher",
+        "importance": 3
+      }
+    ]
+  },
+  "Spring potential": {
+    "group": "Water",
+    "description": "Where springs are most likely to emerge, such as in the Western Ghats.",
+    "pointsHint": "Mapped springs",
+    "layers": [
+      {
+        "name": "Rainfall",
+        "direction": "higher",
+        "importance": 7
+      },
+      {
+        "name": "Lineament density",
+        "direction": "higher",
+        "importance": 8
+      },
+      {
+        "name": "Slope",
+        "direction": "lower",
+        "importance": 5
+      },
+      {
+        "name": "Topographic wetness index",
+        "direction": "higher",
+        "importance": 6
+      },
+      {
+        "name": "Drainage density",
+        "direction": "lower",
+        "importance": 4
+      },
+      {
+        "name": "Land cover",
+        "direction": "categorical",
+        "importance": 5,
+        "ratings": {
+          "10": 4,
+          "20": 4,
+          "30": 3,
+          "40": 5,
+          "50": 1,
+          "60": 2,
+          "70": 1,
+          "80": 5,
+          "90": 5,
+          "95": 4,
+          "100": 2
+        }
+      },
+      {
+        "name": "Soil texture",
+        "direction": "categorical",
+        "importance": 5,
+        "ratings": {
+          "1": 1,
+          "2": 1,
+          "3": 2,
+          "4": 2,
+          "5": 2,
+          "6": 3,
+          "7": 3,
+          "8": 3,
+          "9": 4,
+          "10": 3,
+          "11": 5,
+          "12": 5
+        }
+      }
+    ]
+  },
+  "Flood susceptibility": {
+    "group": "Hazards",
+    "description": "Where floods are most likely to happen.",
+    "pointsHint": "Past flood locations or flooded areas from satellite radar",
+    "layers": [
+      {
+        "name": "Elevation",
+        "direction": "lower",
+        "importance": 7
+      },
+      {
+        "name": "Slope",
+        "direction": "lower",
+        "importance": 7
+      },
+      {
+        "name": "Topographic wetness index",
+        "direction": "higher",
+        "importance": 8
+      },
+      {
+        "name": "Distance to streams",
+        "direction": "lower",
+        "importance": 9
+      },
+      {
+        "name": "Rainfall",
+        "direction": "higher",
+        "importance": 6
+      },
+      {
+        "name": "Flow accumulation",
+        "direction": "higher",
+        "importance": 5
+      },
+      {
+        "name": "Land cover",
+        "direction": "categorical",
+        "importance": 4,
+        "ratings": {
+          "10": 1,
+          "20": 2,
+          "30": 3,
+          "40": 4,
+          "50": 5,
+          "60": 4,
+          "70": 1,
+          "80": 5,
+          "90": 5,
+          "95": 2,
+          "100": 3
+        }
+      }
+    ]
+  },
+  "Landslide susceptibility": {
+    "group": "Hazards",
+    "description": "Where slopes are most likely to fail during heavy rain.",
+    "pointsHint": "Mapped landslide locations",
+    "layers": [
+      {
+        "name": "Slope",
+        "direction": "higher",
+        "importance": 9
+      },
+      {
+        "name": "Rainfall",
+        "direction": "higher",
+        "importance": 7
+      },
+      {
+        "name": "Land cover",
+        "direction": "categorical",
+        "importance": 5,
+        "ratings": {
+          "10": 1,
+          "20": 2,
+          "30": 3,
+          "40": 4,
+          "50": 3,
+          "60": 5,
+          "70": 1,
+          "80": 1,
+          "90": 1,
+          "95": 1,
+          "100": 3
+        }
+      },
+      {
+        "name": "Distance to streams",
+        "direction": "lower",
+        "importance": 4
+      },
+      {
+        "name": "Topographic wetness index",
+        "direction": "higher",
+        "importance": 4
+      }
+    ]
+  },
+  "Soil erosion risk": {
+    "group": "Hazards",
+    "description": "Where soil is most likely to be washed away.",
+    "pointsHint": "Mapped erosion sites such as gullies",
+    "layers": [
+      {
+        "name": "Slope",
+        "direction": "higher",
+        "importance": 8
+      },
+      {
+        "name": "Rainfall",
+        "direction": "higher",
+        "importance": 7
+      },
+      {
+        "name": "Vegetation greenness",
+        "direction": "lower",
+        "importance": 8
+      },
+      {
+        "name": "Soil texture",
+        "direction": "categorical",
+        "importance": 5,
+        "ratings": {
+          "1": 2,
+          "2": 3,
+          "3": 2,
+          "4": 3,
+          "5": 4,
+          "6": 3,
+          "7": 3,
+          "8": 5,
+          "9": 3,
+          "10": 5,
+          "11": 2,
+          "12": 1
+        }
+      },
+      {
+        "name": "Land cover",
+        "direction": "categorical",
+        "importance": 5,
+        "ratings": {
+          "10": 1,
+          "20": 2,
+          "30": 3,
+          "40": 4,
+          "50": 2,
+          "60": 5,
+          "70": 1,
+          "80": 1,
+          "90": 1,
+          "95": 1,
+          "100": 3
+        }
+      }
+    ]
+  },
+  "Solar farm suitability": {
+    "group": "Energy",
+    "description": "Where a solar farm would get a lot of sun on easy, open land.",
+    "pointsHint": "Existing solar plants",
+    "layers": [
+      {
+        "name": "Solar radiation",
+        "direction": "higher",
+        "importance": 9
+      },
+      {
+        "name": "Slope",
+        "direction": "lower",
+        "importance": 8
+      },
+      {
+        "name": "Land cover",
+        "direction": "categorical",
+        "importance": 6,
+        "ratings": {
+          "10": 1,
+          "20": 3,
+          "30": 4,
+          "40": 2,
+          "50": 1,
+          "60": 5,
+          "70": 1,
+          "80": 1,
+          "90": 1,
+          "95": 1,
+          "100": 3
+        }
+      },
+      {
+        "name": "Land surface temperature",
+        "direction": "lower",
+        "importance": 3
+      }
+    ]
+  },
+  "Wind energy potential": {
+    "group": "Energy",
+    "description": "Where winds are strong and the land is open.",
+    "pointsHint": "Existing wind farms",
+    "layers": [
+      {
+        "name": "Wind speed",
+        "direction": "higher",
+        "importance": 9
+      },
+      {
+        "name": "Slope",
+        "direction": "lower",
+        "importance": 6
+      },
+      {
+        "name": "Land cover",
+        "direction": "categorical",
+        "importance": 4,
+        "ratings": {
+          "10": 1,
+          "20": 3,
+          "30": 5,
+          "40": 4,
+          "50": 1,
+          "60": 5,
+          "70": 1,
+          "80": 1,
+          "90": 1,
+          "95": 1,
+          "100": 3
+        }
+      },
+      {
+        "name": "Elevation",
+        "direction": "higher",
+        "importance": 3
+      }
+    ]
+  },
+  "Crop suitability": {
+    "group": "Food and land",
+    "description": "Where crops are most likely to grow well.",
+    "pointsHint": "Existing fields of the crop",
+    "layers": [
+      {
+        "name": "Rainfall",
+        "direction": "higher",
+        "importance": 7
+      },
+      {
+        "name": "Soil texture",
+        "direction": "categorical",
+        "importance": 8,
+        "ratings": {
+          "1": 3,
+          "2": 3,
+          "3": 2,
+          "4": 4,
+          "5": 4,
+          "6": 3,
+          "7": 5,
+          "8": 5,
+          "9": 4,
+          "10": 4,
+          "11": 2,
+          "12": 1
+        }
+      },
+      {
+        "name": "Slope",
+        "direction": "lower",
+        "importance": 7
+      },
+      {
+        "name": "Land surface temperature",
+        "direction": "lower",
+        "importance": 3
+      },
+      {
+        "name": "Vegetation greenness",
+        "direction": "higher",
+        "importance": 4
+      },
+      {
+        "name": "Land cover",
+        "direction": "categorical",
+        "importance": 5,
+        "ratings": {
+          "10": 1,
+          "20": 2,
+          "30": 3,
+          "40": 5,
+          "50": 1,
+          "60": 1,
+          "70": 1,
+          "80": 1,
+          "90": 2,
+          "95": 1,
+          "100": 1
+        }
+      }
+    ]
+  },
+  "Water energy food nexus": {
+    "group": "Combined",
+    "description": "Maps water, energy and food separately, then shows where they agree or clash.",
+    "pointsHint": "Not used. The nexus uses the expert-based methods.",
+    "sectors": {
+      "Water": {
+        "layers": [
+          {
+            "name": "Rainfall",
+            "direction": "higher",
+            "importance": 8
+          },
+          {
+            "name": "Surface water occurrence",
+            "direction": "higher",
+            "importance": 6
+          },
+          {
+            "name": "Evapotranspiration",
+            "direction": "lower",
+            "importance": 4
+          },
+          {
+            "name": "Topographic wetness index",
+            "direction": "higher",
+            "importance": 3
+          }
+        ]
+      },
+      "Energy": {
+        "layers": [
+          {
+            "name": "Solar radiation",
+            "direction": "higher",
+            "importance": 7
+          },
+          {
+            "name": "Wind speed",
+            "direction": "higher",
+            "importance": 6
+          },
+          {
+            "name": "Flow accumulation",
+            "direction": "higher",
+            "importance": 3
+          },
+          {
+            "name": "Slope",
+            "direction": "lower",
+            "importance": 4
+          }
+        ]
+      },
+      "Food": {
+        "layers": [
+          {
+            "name": "Rainfall",
+            "direction": "higher",
+            "importance": 6
+          },
+          {
+            "name": "Soil texture",
+            "direction": "categorical",
+            "importance": 7,
+            "ratings": {
+              "1": 3,
+              "2": 3,
+              "3": 2,
+              "4": 4,
+              "5": 4,
+              "6": 3,
+              "7": 5,
+              "8": 5,
+              "9": 4,
+              "10": 4,
+              "11": 2,
+              "12": 1
+            }
+          },
+          {
+            "name": "Slope",
+            "direction": "lower",
+            "importance": 6
+          },
+          {
+            "name": "Vegetation greenness",
+            "direction": "higher",
+            "importance": 5
+          },
+          {
+            "name": "Land cover",
+            "direction": "categorical",
+            "importance": 5,
+            "ratings": {
+              "10": 1,
+              "20": 2,
+              "30": 3,
+              "40": 5,
+              "50": 1,
+              "60": 1,
+              "70": 1,
+              "80": 1,
+              "90": 2,
+              "95": 1,
+              "100": 1
+            }
+          }
+        ]
+      }
+    }
+  }
+}

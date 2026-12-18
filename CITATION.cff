@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this framework, please cite it."
+title: "Potential Mapping Framework for Google Earth Engine"
+version: 0.1.0
+date-released: 2026-12-18
+authors:
+  - family-names: Madival
+    given-names: Harshit Prakash
+repository-code: "https://github.com/hpmadival/Potential-Mapping-Framework"
+license: MIT
