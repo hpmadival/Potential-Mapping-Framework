@@ -20,8 +20,13 @@
 // (Earth Engine sometimes adds the band name in front of the key.)
 function pick(dictionary, suffix) {
   var d = ee.Dictionary(dictionary);
-  var keys = d.keys().filter(ee.Filter.stringEndsWith('item', suffix));
-  return ee.Number(d.get(keys.get(0)));
+  var keys = d.keys();
+  var matched = keys.filter(ee.Filter.stringEndsWith('item', suffix));
+  // When only ONE value is asked for (for example a single percentile), Earth Engine
+  // names the key after the band alone, so no key ends with our suffix.
+  // In that case we simply take the only key there is.
+  var chosen = ee.List(ee.Algorithms.If(matched.size().gt(0), matched, keys));
+  return ee.Number(d.get(chosen.get(0)));
 }
 
 function percentiles(image, region, scale, pcts, names) {
